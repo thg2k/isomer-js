@@ -49,6 +49,7 @@ Point.prototype.scale = function(origin, dx, dy, dz) {
   return p.translate(origin.x, origin.y, origin.z);
 };
 
+
 /**
  * Rotate about origin on the X axis
  */
@@ -63,6 +64,7 @@ Point.prototype.rotateX = function(origin, angle) {
   return p.translate(origin.x, origin.y, origin.z);
 };
 
+
 /**
  * Rotate about origin on the Y axis
  */
@@ -76,6 +78,7 @@ Point.prototype.rotateY = function(origin, angle) {
 
   return p.translate(origin.x, origin.y, origin.z);
 };
+
 
 /**
  * Rotate about origin on the Z axis

@@ -6,9 +6,11 @@ function Canvas(elem) {
   this.height = elem.height;
 }
 
+
 Canvas.prototype.clear = function() {
   this.ctx.clearRect(0, 0, this.width, this.height);
 };
+
 
 Canvas.prototype.path = function(points, color) {
   this.ctx.beginPath();
@@ -29,5 +31,6 @@ Canvas.prototype.path = function(points, color) {
   this.ctx.fill();
   this.ctx.restore();
 };
+
 
 module.exports = Canvas;

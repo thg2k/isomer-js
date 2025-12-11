@@ -15,6 +15,7 @@ function Isomer(canvasId, options) {
   options = options || {};
 
   this.canvas = new Canvas(canvasId);
+
   this.angle = Math.PI / 6;
 
   this.scale = options.scale || 70;
@@ -40,6 +41,7 @@ function Isomer(canvasId, options) {
   this.lightColor = options.lightColor || new Color(255, 255, 255);
 }
 
+
 /**
  * Sets the light position for drawing.
  */
@@ -47,6 +49,7 @@ Isomer.prototype.setLightPosition = function(x, y, z) {
   this.lightPosition = new Vector(x, y, z);
   this.lightAngle = this.lightPosition.normalize();
 };
+
 
 Isomer.prototype._translatePoint = function(point) {
   /**
@@ -112,6 +115,7 @@ Isomer.prototype._addPath = function(path, baseColor) {
   this.canvas.path(path.points.map(this._translatePoint.bind(this)), color);
 };
 
+
 /**
  * Precalculates transformation values based on the current angle and scale
  * which in theory reduces costly cos and sin calls
@@ -129,6 +133,7 @@ Isomer.prototype._calculateTransformation = function() {
   ];
 };
 
+
 /* Namespace our primitives */
 Isomer.Canvas = Canvas;
 Isomer.Color = Color;
@@ -137,5 +142,5 @@ Isomer.Point = Point;
 Isomer.Shape = Shape;
 Isomer.Vector = Vector;
 
-/* Expose Isomer API */
+
 module.exports = Isomer;

@@ -1,5 +1,6 @@
 var Point = require('./point');
 
+
 /**
  * Path utility class
  *
@@ -45,6 +46,7 @@ Path.prototype.translate = function() {
   }));
 };
 
+
 /**
  * Returns a new path rotated along the X axis by a given origin
  *
@@ -58,6 +60,7 @@ Path.prototype.rotateX = function() {
   }));
 };
 
+
 /**
  * Returns a new path rotated along the Y axis by a given origin
  *
@@ -70,6 +73,7 @@ Path.prototype.rotateY = function() {
     return point.rotateY.apply(point, args);
   }));
 };
+
 
 /**
  * Returns a new path rotated along the Z axis by a given origin
@@ -116,6 +120,7 @@ Path.prototype.depth = function() {
 /**
  * Some paths to play with
  */
+
 
 /**
  * A rectangle with the bottom-left corner in the origin
@@ -175,5 +180,4 @@ Path.Star = function(origin, outerRadius, innerRadius, points) {
 };
 
 
-/* Expose the Path constructor */
 module.exports = Path;

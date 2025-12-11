@@ -12,6 +12,7 @@ function Color(r, g, b, a) {
   this.loadHSL();
 };
 
+
 Color.prototype.toHex = function() {
   // Pad with 0s
   var hex = (this.r * 256 * 256 + this.g * 256 + this.b).toString(16);
@@ -120,5 +121,6 @@ Color.prototype._hue2rgb = function(p, q, t) {
   if (t < 2 / 3) return p + (q - p) * (2 / 3 - t) * 6;
   return p;
 };
+
 
 module.exports = Color;
