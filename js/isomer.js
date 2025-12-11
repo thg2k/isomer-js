@@ -1,4 +1,5 @@
 import { Canvas } from "./canvas.js";
+import { Svg } from "./svg.js";
 import { Color } from "./color.js";
 import { Path } from "./path.js";
 import { Point } from "./point.js";
@@ -14,7 +15,10 @@ import { Vector } from "./vector.js";
 function Isomer(canvasId, options) {
   options = options || {};
 
-  this.canvas = new Canvas(canvasId);
+  if (canvasId.tagName == "svg")
+    this.canvas = new Svg(canvasId);
+  else
+    this.canvas = new Canvas(canvasId);
 
   this.angle = Math.PI / 6;
 
