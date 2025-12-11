@@ -123,4 +123,4 @@ Color.prototype._hue2rgb = function(p, q, t) {
 };
 
 
-module.exports = Color;
+export { Color };

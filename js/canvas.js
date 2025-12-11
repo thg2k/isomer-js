@@ -33,4 +33,4 @@ Canvas.prototype.path = function(points, color) {
 };
 
 
-module.exports = Canvas;
+export { Canvas };

@@ -44,4 +44,4 @@ Vector.prototype.normalize = function() {
 };
 
 
-module.exports = Vector;
+export { Vector };

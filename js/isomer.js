@@ -1,9 +1,9 @@
-var Canvas = require('./canvas');
-var Color = require('./color');
-var Path = require('./path');
-var Point = require('./point');
-var Shape = require('./shape');
-var Vector = require('./vector');
+import { Canvas } from "./canvas.js";
+import { Color } from "./color.js";
+import { Path } from "./path.js";
+import { Point } from "./point.js";
+import { Shape } from "./shape.js";
+import { Vector } from "./vector.js";
 
 
 /**
@@ -143,4 +143,4 @@ Isomer.Shape = Shape;
 Isomer.Vector = Vector;
 
 
-module.exports = Isomer;
+export { Isomer };

@@ -1,4 +1,4 @@
-var Point = require('./point');
+import { Point } from "./point.js";
 
 
 /**
@@ -180,4 +180,4 @@ Path.Star = function(origin, outerRadius, innerRadius, points) {
 };
 
 
-module.exports = Path;
+export { Path };
