@@ -20,7 +20,7 @@ function Isomer(canvasId, options) {
   else
     this.canvas = new Canvas(canvasId);
 
-  this.angle = Math.PI / 6;
+  this.angle = options.angle || Math.PI / 6;
 
   this.scale = options.scale || 70;
 
